@@ -27,6 +27,8 @@ cargo build --release
 - [[Jetson-Setup]] — deploying on Jetson Orin Nano 8GB (incl. the libstdc++ gotcha)
 - [[Training-in-Isaac-Lab]] — cloud training runs, results, lessons learned
 - [[Servo-Bench-JIMU]] — UBTECH JIMU servo protocol and the bench test plan
+- [[Cloud-Training]] — renting a cloud GPU: runbook, costs, terminate-the-instance rule
+- [[Troubleshooting]] — Jetson build/ONNX/servo issues by symptom
 
 ## Status snapshot
 
